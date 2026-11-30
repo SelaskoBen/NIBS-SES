@@ -2,7 +2,7 @@
 
 The NIBS-SES is an open-access questionnaire that measures the side effects and tolerability of non-invasive brain stimulation, including transcranial magnetic stimulation (TMS), transcranial electrical stimulation (tES), and transcranial ultrasound stimulation (tUS). It is designed for repeated use across sessions and records both the acute effects during a session and the delayed effects between sessions.
 
-The primary archive of the NIBS-SES is the Open Science Framework (https://doi.org/10.17605/OSF.IO/XZ3NB). This repository holds the same files.
+This repository is the primary archive of the NIBS-SES and holds all updated versions. Version 1.1 is also on the Open Science Framework (https://doi.org/10.17605/OSF.IO/XZ3NB), where projects can no longer be updated after February 19, 2027.
 
 ## Publication
 
