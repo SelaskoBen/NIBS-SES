@@ -18,22 +18,22 @@ The NIBS-SES was professionally translated and reviewed by field experts and is 
 
 | Language | Folder |
 |---|---|
-| العربية (Arabic) | [Arabic](Arabic/) |
-| Euskara (Basque) | [Basque](Basque/) |
-| Català (Catalan) | [Catalan](Catalan/) |
-| Nederlands (Dutch) | [Dutch](Dutch/) |
-| English (original version) | [English](English/) |
-| Français (French) | [French](French/) |
-| Galego (Galician) | [Galician](Galician/) |
-| Deutsch (German) | [German](German/) |
-| हिन्दी (Hindi) | [Hindi](Hindi/) |
-| Italiano (Italian) | [Italian](Italian/) |
-| 日本語 (Japanese) | [Japanese](Japanese/) |
-| 한국어 (Korean) | [Korean](Korean/) |
-| 中文（简体） (Mandarin Chinese) | [Mandarin](Mandarin/) |
-| فارسی (Persian) | [Persian](Persian/) |
-| Português (Portuguese) | [Portuguese](Portuguese/) |
-| Español (Spanish) | [Spanish](Spanish/) |
+| [العربية (Arabic)](Arabic/README.md) | [Arabic](Arabic/) |
+| [Euskara (Basque)](Basque/README.md) | [Basque](Basque/) |
+| [Català (Catalan)](Catalan/README.md) | [Catalan](Catalan/) |
+| [Nederlands (Dutch)](Dutch/README.md) | [Dutch](Dutch/) |
+| [English (original version)](English/README.md) | [English](English/) |
+| [Français (French)](French/README.md) | [French](French/) |
+| [Galego (Galician)](Galician/README.md) | [Galician](Galician/) |
+| [Deutsch (German)](German/README.md) | [German](German/) |
+| [हिन्दी (Hindi)](Hindi/README.md) | [Hindi](Hindi/) |
+| [Italiano (Italian)](Italian/README.md) | [Italian](Italian/) |
+| [日本語 (Japanese)](Japanese/README.md) | [Japanese](Japanese/) |
+| [한국어 (Korean)](Korean/README.md) | [Korean](Korean/) |
+| [中文（简体） (Mandarin Chinese)](Mandarin/README.md) | [Mandarin](Mandarin/) |
+| [فارسی (Persian)](Persian/README.md) | [Persian](Persian/) |
+| [Português (Portuguese)](Portuguese/README.md) | [Portuguese](Portuguese/) |
+| [Español (Spanish)](Spanish/README.md) | [Spanish](Spanish/) |
 
 ## Files
 
