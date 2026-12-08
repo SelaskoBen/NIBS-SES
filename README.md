@@ -20,8 +20,6 @@ Selaskowski, B., Koelsch, C., Baeken, C., Blumberger, D. M., Brunoni, A. R., Hur
 
 Copies of the article and its supplement are in this repository: [article](Publication/Selaskowski_2026_BrainStimulation_NIBS-SES.pdf) and [supplement](Publication/Selaskowski_2026_BrainStimulation_NIBS-SES_Supplement.pdf). Both are open access under CC BY 4.0.
 
-The OSF repository can be cited as https://doi.org/10.17605/OSF.IO/XZ3NB.
-
 ## Languages
 
 The NIBS-SES was professionally translated and reviewed by field experts and is available in 16 languages.
@@ -59,38 +57,30 @@ The digital versions store the 0 to 4 rating scales as 1 to 5. Subtract 1 from e
 
 The table [items/NIBS-SES_items_v1.1.csv](items/NIBS-SES_items_v1.1.csv) lists the wording of all items in the 16 languages.
 
-## Questions and answers
+## Q&A
 
-**Which stimulation methods is the NIBS-SES for?**
+**Which stimulation methods is the NIBS-SES for?**\
+A shared item set has been developed based on a literature review, so the NIBS-SES can be used in transcranial magnetic stimulation (TMS), transcranial electrical stimulation (tES) such as transcranial direct current stimulation (tDCS) and transcranial alternating current stimulation (tACS), and transcranial ultrasound stimulation (tUS or TUS) / transcranial focused ultrasound (tFUS).
 
-A shared item set has been developed based on a literature review, so the NIBS-SES can be used in transcranial magnetic stimulation (TMS), transcranial electrical stimulation (tES) such as transcranial direct current stimulation (tDCS) and transcranial alternating current stimulation (tACS), and transcranial ultrasound stimulation (tUS or TUS), including transcranial focused ultrasound (tFUS).
-
-**Can it be used in every session?**
-
+**Can it be used in every session?**\
 Yes. It was developed for session-by-session use and routine monitoring across multiple sessions.
 
-**Does it separate effects during a session from effects between sessions?**
-
+**Does it separate effects during a session from effects between sessions?**\
 Yes. One part covers the session just completed, the other the time since the previous session.
 
-**Can it be used in accelerated protocols?**
-
+**Can it be used in accelerated protocols?**\
 In principle, yes. The between-session part always refers to the interval since the previous session, however short. It has not yet been validated in accelerated TMS protocols.
 
-**Which languages are available?**
-
+**Which languages are available?**\
 The English version of the NIBS-SES has been professionally translated into 15 languages: Arabic, Basque, Catalan, Dutch, French, Galician, German, Hindi, Italian, Japanese, Korean, Mandarin Chinese, Persian, Portuguese and Spanish.
 
-**Is there a digital version?**
-
+**Is there a digital version?**\
 Yes. Ready-to-import files for REDCap, Qualtrics and SoSci Survey are available in all 16 languages.
 
-**How was it developed?**
-
+**How was it developed?**\
 The items were adapted based on a literature review of adverse effects in TMS, tES and tUS covering 6,415 participants and on patient-reported data from 851 TMS sessions. An international expert panel then refined the items.
 
-**Can I use, adapt or translate it?**
-
+**Can I use, adapt or translate it?**\
 Yes, including in clinical and commercial settings, under CC BY 4.0 with citation of the **[original development publication](https://doi.org/10.1016/j.brs.2026.103252)**.
 
 ## Version history
