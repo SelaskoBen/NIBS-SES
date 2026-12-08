@@ -18,7 +18,7 @@ Please find the [accompanying open-access publication in Brain Stimulation here]
 
 Selaskowski, B., Koelsch, C., Baeken, C., Blumberger, D. M., Brunoni, A. R., Hurlemann, R., Lerma-Usabiaga, G., Noda, Y., Paz-Alonso, P. M., Rivadulla, C., Sun, J., Venkatasubramanian, G., Sack, A. T., Rossi, S., Valero-Cabré, A., & Kiebs, M. (2026). The Non-Invasive Brain Stimulation Side Effect Scale (NIBS-SES): development of a brief, multilingual questionnaire for monitoring adverse effects in transcranial magnetic, electrical and ultrasound stimulation. Brain Stimulation, 19(6), 103252. https://doi.org/10.1016/j.brs.2026.103252
 
-Copies of the article and its supplement are in this repository: [article](Publication/Selaskowski_2026_BrainStimulation_NIBS-SES.pdf) and [supplement](Publication/Selaskowski_2026_BrainStimulation_NIBS-SES_Supplement.pdf). Both are open access under CC BY 4.0.
+This repository holds copies of the [article](Publication/Selaskowski_2026_BrainStimulation_NIBS-SES.pdf) and the [supplement](Publication/Selaskowski_2026_BrainStimulation_NIBS-SES_Supplement.pdf). Both are open access under CC BY 4.0.
 
 ## Languages
 
@@ -60,7 +60,7 @@ The table [items/NIBS-SES_items_v1.1.csv](items/NIBS-SES_items_v1.1.csv) lists t
 ## Q&A
 
 **Which stimulation methods is the NIBS-SES for?**\
-A shared item set has been developed based on a literature review, so the NIBS-SES can be used in transcranial magnetic stimulation (TMS), transcranial electrical stimulation (tES) such as transcranial direct current stimulation (tDCS) and transcranial alternating current stimulation (tACS), and transcranial ultrasound stimulation (tUS or TUS) / transcranial focused ultrasound (tFUS).
+Based on a literature review of adverse effects across methods, a shared item set was developed for transcranial magnetic stimulation (TMS), transcranial electrical stimulation (tES) such as transcranial direct current stimulation (tDCS) and transcranial alternating current stimulation (tACS), and transcranial ultrasound stimulation (tUS or TUS) / transcranial focused ultrasound (tFUS).
 
 **Can it be used in every session?**\
 Yes. It was developed for session-by-session use and routine monitoring across multiple sessions.
@@ -69,7 +69,7 @@ Yes. It was developed for session-by-session use and routine monitoring across m
 Yes. One part covers the session just completed, the other the time since the previous session.
 
 **Can it be used in accelerated protocols?**\
-In principle, yes. The between-session part always refers to the interval since the previous session, however short. It has not yet been validated in accelerated TMS protocols.
+The questions on effects between sessions refer to the time since the previous session, even if it took place on the same day. Of note, the NIBS-SES has not yet been validated in accelerated TMS protocols.
 
 **Which languages are available?**\
 The English version of the NIBS-SES has been professionally translated into 15 languages: Arabic, Basque, Catalan, Dutch, French, Galician, German, Hindi, Italian, Japanese, Korean, Mandarin Chinese, Persian, Portuguese and Spanish.
@@ -85,6 +85,7 @@ Yes, including in clinical and commercial settings, under CC BY 4.0 with citatio
 
 ## Version history
 
+- Repository update (December 2026). Article and supplement added, README with an overview of the items and a Q&A.
 - Version 1.1 (November 2026). DOI of the publication in the footer, layout corrections for cut-off table cells in the PDFs, minor spelling corrections and corrected Basque response anchors. REDCap versions added.
 - Version 1.0 (June 2026). First release.
 
